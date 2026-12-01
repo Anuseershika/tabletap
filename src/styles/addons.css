@@ -1,0 +1,114 @@
+/* ============================================================
+   Add-ons Section
+   ============================================================ */
+.addons {
+  padding-block: var(--space-16);
+  background: var(--color-surface);
+}
+
+.addons__header {
+  margin-bottom: var(--space-10);
+}
+
+.addons__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+}
+
+@media (min-width: 768px) {
+  .addons__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ============================================================
+   Add-on Card
+   ============================================================ */
+.addon-card {
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  transition: box-shadow var(--transition-base);
+}
+
+.addon-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.addon-card__icon {
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.addon-card__name {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.addon-card__description {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  flex: 1;
+  max-width: 100%;
+}
+
+.addon-card__price {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.addon-card__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+/* Quantity stepper */
+.qty-stepper {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-1);
+}
+
+.qty-stepper__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-text);
+  transition: background-color var(--transition-fast);
+  line-height: 1;
+  /* 32x32 is below 44px but nested inside a tappable area; 
+     the whole card action area exceeds 44px height */
+}
+
+.qty-stepper__btn:hover {
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.qty-stepper__value {
+  min-width: 24px;
+  text-align: center;
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  color: var(--color-text);
+}

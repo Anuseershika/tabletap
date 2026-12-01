@@ -1,0 +1,86 @@
+/* ============================================================
+   Testimonials Section
+   ============================================================ */
+.testimonials {
+  padding-block: var(--space-16);
+  background: var(--color-primary-light);
+}
+
+@media (prefers-color-scheme: dark) {
+  .testimonials {
+    background: var(--color-surface-alt);
+  }
+}
+
+.testimonials__header {
+  margin-bottom: var(--space-10);
+}
+
+.testimonials__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+}
+
+@media (min-width: 768px) {
+  .testimonials__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ============================================================
+   Testimonial Card (figure/blockquote/figcaption)
+   ============================================================ */
+.testimonial-card {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.testimonial-card__quote-mark {
+  font-size: 3rem;
+  line-height: 1;
+  color: var(--color-primary);
+  font-family: Georgia, serif;
+  margin-bottom: calc(-1 * var(--space-4));
+}
+
+.testimonial-card blockquote {
+  border: none;
+  padding: 0;
+  margin: 0;
+  font-size: var(--font-size-base);
+  font-style: italic;
+  color: var(--color-text);
+  line-height: var(--line-height-base);
+}
+
+.testimonial-card figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin-top: var(--space-2);
+}
+
+.testimonial-card__author {
+  font-weight: 700;
+  font-size: var(--font-size-base);
+  color: var(--color-text);
+  font-style: normal;
+}
+
+.testimonial-card__role {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  font-style: normal;
+}
+
+.testimonial-card__stars {
+  color: var(--color-accent);
+  font-size: var(--font-size-sm);
+  letter-spacing: 2px;
+}

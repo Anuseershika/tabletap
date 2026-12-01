@@ -1,0 +1,14 @@
+import "../styles/features.css";
+
+export default function FeatureCard({ icon, title, description }) {
+  return (
+    <article className="feature-card">
+      {/* Icon is decorative — the title provides the context */}
+      <div className="feature-card__icon" aria-hidden="true">
+        {icon}
+      </div>
+      <h3 className="feature-card__title">{title}</h3>
+      <p className="feature-card__description">{description}</p>
+    </article>
+  );
+}
